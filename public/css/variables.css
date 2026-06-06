@@ -1,0 +1,65 @@
+/* SaludYa Design System — Variables CSS */
+:root {
+  --teal: #0B7A75;
+  --teal-dark: #075E5A;
+  --teal-light: #E6F4F3;
+  --gold: #C9A84C;
+  --charcoal: #1C2B2A;
+  --mist: #F0F5F5;
+  --success: #27AE60;
+  --warning: #E67E22;
+  --danger: #C0392B;
+  --white: #FFFFFF;
+  --gray-100: #F8F9FA;
+  --gray-200: #E9ECEF;
+  --gray-300: #DEE2E6;
+  --gray-400: #CED4DA;
+  --gray-500: #ADB5BD;
+  --gray-600: #6C757D;
+  --gray-700: #495057;
+  --gray-800: #343A40;
+
+  /* Badge colors */
+  --badge-confirmed-bg: #D5F5E3;
+  --badge-confirmed-text: #1E8449;
+  --badge-pending-bg: #FEF9E7;
+  --badge-pending-text: #D68910;
+  --badge-completed-bg: #EBF5FB;
+  --badge-completed-text: #1A5276;
+  --badge-cancelled-bg: #FDECEA;
+  --badge-cancelled-text: #922B21;
+  --badge-noshow-bg: #F8F9FA;
+  --badge-noshow-text: #5D6D7E;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 100px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(11, 122, 117, 0.06);
+  --shadow-md: 0 4px 16px rgba(11, 122, 117, 0.10);
+  --shadow-lg: 0 8px 32px rgba(11, 122, 117, 0.15);
+
+  /* Font */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+
+  /* Transition */
+  --transition: all 0.2s ease;
+}

@@ -1,0 +1,291 @@
+/* SaludYa — Panel Médico */
+
+.medico-layout {
+  min-height: 100vh;
+  background: var(--mist);
+}
+
+/* TopBar Médico */
+.topbar-medico {
+  background: var(--charcoal);
+  color: var(--white);
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.topbar-medico .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: var(--font-size-lg);
+}
+
+.topbar-medico .nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.topbar-medico .nav-links a {
+  color: rgba(255,255,255,0.7);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: var(--transition);
+}
+
+.topbar-medico .nav-links a:hover,
+.topbar-medico .nav-links a.active {
+  color: var(--white);
+  border-bottom-color: var(--teal);
+}
+
+.topbar-medico .user-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.topbar-medico .user-section .doctor-name {
+  font-size: var(--font-size-sm);
+  opacity: 0.85;
+}
+
+.topbar-medico .btn-logout {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+}
+
+.topbar-medico .btn-logout:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Stats Row */
+.medico-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  padding: 24px 32px;
+}
+
+.medico-stat-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  text-align: center;
+  border: 1px solid var(--teal-light);
+}
+
+.medico-stat-card .stat-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.medico-stat-card .stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--gray-600);
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+/* Agenda Section */
+.agenda-section {
+  padding: 0 32px 32px;
+}
+
+.agenda-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.agenda-header h2 {
+  font-size: var(--font-size-xl);
+  color: var(--charcoal);
+}
+
+.agenda-header .date-display {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+.agenda-table-container {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.agenda-table {
+  width: 100%;
+}
+
+.agenda-table th {
+  background: var(--charcoal);
+  color: var(--white);
+  padding: 14px 16px;
+  text-align: left;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.agenda-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray-200);
+  font-size: var(--font-size-sm);
+  vertical-align: middle;
+}
+
+.agenda-table tr:last-child td {
+  border-bottom: none;
+}
+
+.agenda-table tr:hover td {
+  background: var(--mist);
+}
+
+.agenda-table .time-cell {
+  font-weight: 600;
+  color: var(--teal);
+}
+
+.agenda-table .action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-complete {
+  background: var(--teal-light);
+  color: var(--teal);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.btn-complete:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.btn-noshow {
+  background: #FEF0E7;
+  color: var(--warning);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.btn-noshow:hover {
+  background: var(--warning);
+  color: var(--white);
+}
+
+.btn-block-slot {
+  background: var(--gray-100);
+  color: var(--gray-600);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+}
+
+.btn-block-slot:hover {
+  background: var(--gray-200);
+}
+
+/* Bottom Bar */
+.medico-bottom-bar {
+  background: var(--white);
+  border-top: 1px solid var(--teal-light);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.medico-bottom-bar .summary {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+.medico-bottom-bar .summary strong {
+  color: var(--teal);
+}
+
+.medico-bottom-bar .next-appointment {
+  font-size: var(--font-size-sm);
+  color: var(--charcoal);
+}
+
+/* Disponibilidad */
+.disponibilidad-section {
+  padding: 24px 32px;
+}
+
+.disponibilidad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.day-config-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  border: 1px solid var(--teal-light);
+}
+
+.day-config-card h4 {
+  font-size: var(--font-size-md);
+  margin-bottom: 12px;
+  color: var(--charcoal);
+}
+
+.day-config-card .time-range {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: var(--font-size-sm);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .medico-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .medico-stats {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 16px;
+  }
+  .agenda-section {
+    padding: 0 16px 80px;
+  }
+  .topbar-medico {
+    padding: 12px 16px;
+  }
+  .topbar-medico .nav-links {
+    display: none;
+  }
+}

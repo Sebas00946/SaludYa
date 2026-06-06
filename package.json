@@ -1,0 +1,10 @@
+{
+  "name": "saludya-frontend",
+  "version": "1.0.0",
+  "description": "SaludYa — Sistema Web de Gestión de Citas Médicas (Maquetado Frontend)",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public -l 8000",
+    "start": "npx serve public -l 8000"
+  }
+}

@@ -1,0 +1,334 @@
+/* SaludYa — Login & Registro */
+
+.login-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+/* Panel Izquierdo */
+.login-left {
+  background: var(--teal);
+  color: var(--white);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-left::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.login-logo-icon {
+  width: 52px;
+  height: 52px;
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.login-logo h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+}
+
+.login-left .subtitle {
+  font-size: var(--font-size-md);
+  opacity: 0.85;
+  margin-bottom: 40px;
+}
+
+.login-left .divider {
+  width: 40px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+  margin-bottom: 32px;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--font-size-md);
+}
+
+.benefit-item .icon {
+  font-size: 20px;
+}
+
+.testimonial {
+  background: rgba(255,255,255,0.1);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-top: auto;
+}
+
+.testimonial p {
+  font-style: italic;
+  font-size: var(--font-size-sm);
+  opacity: 0.9;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.testimonial .author {
+  font-size: var(--font-size-xs);
+  opacity: 0.7;
+}
+
+/* Panel Derecho */
+.login-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  background: var(--white);
+}
+
+.login-form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-form-container .brand {
+  text-align: center;
+  color: var(--teal);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 32px;
+}
+
+.login-form-container h2 {
+  font-size: var(--font-size-2xl);
+  color: var(--charcoal);
+  margin-bottom: 4px;
+}
+
+.login-form-container .form-subtitle {
+  color: var(--gray-600);
+  font-size: var(--font-size-sm);
+  margin-bottom: 24px;
+}
+
+.login-form-container .tabs {
+  margin-bottom: 28px;
+}
+
+.login-form .form-group {
+  margin-bottom: 20px;
+}
+
+.password-toggle {
+  cursor: pointer;
+  user-select: none;
+}
+
+.login-form .forgot-link {
+  display: block;
+  text-align: right;
+  font-size: var(--font-size-xs);
+  color: var(--teal);
+  margin-top: -12px;
+  margin-bottom: 20px;
+}
+
+.login-form .btn-primary {
+  width: 100%;
+  padding: 14px;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+.login-form .register-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+.login-form .register-link a {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.login-form .security-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--gray-200);
+  font-size: var(--font-size-xs);
+  color: var(--gray-500);
+}
+
+.login-form .security-badge .dot {
+  width: 6px;
+  height: 6px;
+  background: var(--success);
+  border-radius: 50%;
+}
+
+/* Separador con "o" */
+.form-separator {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+.form-separator::before,
+.form-separator::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gray-300);
+}
+.form-separator span {
+  padding: 0 12px;
+  font-size: var(--font-size-xs);
+  color: var(--gray-500);
+}
+
+/* === REGISTRO === */
+.registro-container {
+  min-height: 100vh;
+  background: var(--mist);
+  padding: 40px 20px;
+}
+
+.registro-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.registro-progress {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.registro-progress .step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.registro-progress .step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--gray-200);
+  color: var(--gray-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.registro-progress .step.active .step-circle {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.registro-progress .step.completed .step-circle {
+  background: var(--success);
+  color: var(--white);
+}
+
+.registro-progress .step-line {
+  width: 40px;
+  height: 2px;
+  background: var(--gray-300);
+}
+
+.registro-progress .step.completed + .step-line,
+.step-line.completed {
+  background: var(--teal);
+}
+
+.registro-step {
+  display: none;
+}
+.registro-step.active {
+  display: block;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.password-strength {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+}
+.password-strength .segment {
+  flex: 1;
+  height: 4px;
+  background: var(--gray-200);
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+.password-strength.level-1 .segment:nth-child(1) { background: var(--danger); }
+.password-strength.level-2 .segment:nth-child(1),
+.password-strength.level-2 .segment:nth-child(2) { background: var(--warning); }
+.password-strength.level-3 .segment:nth-child(1),
+.password-strength.level-3 .segment:nth-child(2),
+.password-strength.level-3 .segment:nth-child(3) { background: #F1C40F; }
+.password-strength.level-4 .segment { background: var(--success); }
+
+.registro-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-container {
+    grid-template-columns: 1fr;
+  }
+  .login-left {
+    display: none;
+  }
+  .login-right {
+    padding: 24px;
+  }
+}

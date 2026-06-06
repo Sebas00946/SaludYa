@@ -1,0 +1,16 @@
+# Manuales internos (no incluir en deploy)
+MANUAL_BACKEND_SALUDYA.md
+MANUAL_FRONTEND_SALUDYA.md
+
+# IDE
+.vscode/
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

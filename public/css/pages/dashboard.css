@@ -1,0 +1,280 @@
+/* SaludYa — Dashboard Paciente */
+
+.dashboard-layout {
+  min-height: 100vh;
+  background: var(--mist);
+}
+
+/* NavBar */
+.navbar {
+  background: var(--white);
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--teal-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: var(--font-size-lg);
+  color: var(--teal);
+}
+
+.navbar-logo .logo-icon {
+  font-size: 24px;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 24px;
+}
+
+.navbar-menu a {
+  color: var(--gray-600);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-menu a:hover,
+.navbar-menu a.active {
+  color: var(--teal);
+  border-bottom-color: var(--teal);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar-user .user-name {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 8px 0;
+  min-width: 160px;
+  display: none;
+  z-index: 200;
+}
+
+.user-dropdown.show {
+  display: block;
+}
+
+.user-dropdown a {
+  display: block;
+  padding: 10px 16px;
+  color: var(--charcoal);
+  font-size: var(--font-size-sm);
+}
+
+.user-dropdown a:hover {
+  background: var(--mist);
+}
+
+/* Hero Banner */
+.hero-banner {
+  background: var(--teal-light);
+  padding: 32px;
+  margin: 24px 32px;
+  border-radius: var(--radius-lg);
+}
+
+.hero-banner h2 {
+  font-size: var(--font-size-2xl);
+  color: var(--charcoal);
+  margin-bottom: 24px;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.quick-action-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  border: 1px solid transparent;
+}
+
+.quick-action-card:hover {
+  border-color: var(--teal);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.quick-action-card .icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.quick-action-card .label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--charcoal);
+}
+
+/* Main Content */
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  padding: 0 32px 32px;
+}
+
+/* Appointments Section */
+.section-title {
+  font-size: var(--font-size-xl);
+  color: var(--charcoal);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.appointment-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.appointment-card {
+  background: var(--white);
+  border: 1px solid var(--teal-light);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.appointment-info .doctor-name {
+  font-weight: 600;
+  font-size: var(--font-size-md);
+  margin-bottom: 4px;
+}
+
+.appointment-info .specialty {
+  color: var(--gray-600);
+  font-size: var(--font-size-sm);
+}
+
+.appointment-info .datetime {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+.appointment-info .reason {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+  margin-top: 6px;
+  font-style: italic;
+}
+
+.appointment-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+/* Sidebar Stats */
+.sidebar-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.reminder-card {
+  background: var(--white);
+  border: 1px solid var(--teal-light);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.reminder-card h4 {
+  font-size: var(--font-size-sm);
+  color: var(--teal);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reminder-card .countdown {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--charcoal);
+  text-align: center;
+  margin: 12px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* History Table */
+.history-section {
+  margin-top: 32px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+  .quick-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+  .navbar-menu {
+    display: none;
+  }
+  .hero-banner {
+    margin: 16px;
+    padding: 20px;
+  }
+  .quick-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-content {
+    padding: 0 16px 16px;
+  }
+}
